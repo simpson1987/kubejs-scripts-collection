@@ -6,7 +6,7 @@ A collection of standalone KubeJS scripts and mod compatibility fixes created wh
 
 | Script | Folder | Tested On | Description |
 | :--- | :--- | :--- | :--- |
-| [aether_pipe_capabilities.js](kubejs/startup_scripts/aether_pipe_capabilities.js) | [startup_scripts](kubejs/startup_scripts) | • MC 1.21.1 <br/>• NeoForge - 21.1.267 <br/>• The Aether 1.21.1-1.5.10 | Attaches item transfer capabilities to Aether machines so modded pipes can insert/extract items ([Issue #2825](https://github.com)). |
+| [aether_pipe_capabilities.js](kubejs/startup_scripts/aether_pipe_capabilities.js) | [startup_scripts](kubejs/startup_scripts) | • MC 1.21.1 <br/>• NeoForge - 21.1.267 <br/>• The Aether 1.21.1-1.5.10 | Attaches item transfer capabilities to Aether machines so modded pipes can insert/extract items ([Issue #2825](https://github.com/The-Aether-Team/The-Aether/issues/2825)). |
 
 ## Installation
 
